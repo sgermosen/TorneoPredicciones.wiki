@@ -1,0 +1,3 @@
+The user after register and create an account, need to enter to their groups managment, where they can create almost group than they need to follow the competition, it means, than each group are especific only for one competition.
+
+Them, the user after create a group can access to it, to see the panel administration where they can see the other users than applied to your groups and you can reject or aprove the petitions, they can fire users from group if they want.
